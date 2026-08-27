@@ -183,7 +183,7 @@ The source code for the proposed JQ-Graph framework, ablation variants, comparis
 
 The model weights, pretrained backbone weights, processed experimental data, trajectory comparison results, and figure-generation data required to reproduce the reported experiments are archived in Zenodo:
 
-<https://doi.org/10.5281/zenodo.22126448>
+<>
 
 Third-party datasets used in this study remain subject to their original providers' licenses and terms of use. Users should cite the corresponding datasets and original sources when reusing these data.
 
