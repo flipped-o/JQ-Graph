@@ -1,0 +1,16 @@
+yacs==0.1.8
+cython
+opencv-python
+tqdm
+nltk
+numpy
+scipy
+chumpy
+boto3
+requests
+pytorch-transformers==1.2.0
+matplotlib
+pandas
+pyyaml
+# MANO layer used by MeshGraphormer. Install with:
+# pip install git+https://github.com/hassony2/manopth.git

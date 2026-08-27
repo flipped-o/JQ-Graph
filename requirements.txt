@@ -1,0 +1,43 @@
+# Core runtime dependencies for JQ_Graph_260823_3
+numpy
+opencv-python
+pillow
+pyyaml
+tqdm
+pandas
+scipy
+matplotlib
+scikit-image
+einops
+timm
+yacs==0.1.8
+pytorch-lightning
+transformers
+pytorch-transformers==1.2.0
+omegaconf
+hydra-core
+rich
+webdataset
+gdown
+boto3
+requests
+cython
+nltk
+smplx==0.1.28
+xtcocotools
+
+# Optional / model-specific dependencies
+# Install these if you use the comparison models or rendering utilities.
+# chumpy @ git+https://github.com/mattloper/chumpy
+# detectron2 @ git+https://github.com/facebookresearch/detectron2
+# manopth @ git+https://github.com/hassony2/manopth.git
+# fvcore
+# iopath
+# mmcv
+# mmengine
+# torch-geometric
+# xformers
+# pyrender
+# openmesh
+# psbody-mesh
+# trimesh
