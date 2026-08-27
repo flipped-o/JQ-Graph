@@ -61,8 +61,8 @@ Users should download the original datasets from their official sources and foll
 ## Weights and results
 
 The pretrained backbone weights, trained checkpoints, ablation model weights, benchmark model weights, model configuration files, processed experimental data, trajectory comparison results, and spreadsheet files used for visualization and performance analysis are archived on Zenodo:
+https://doi.org/10.5281/zenodo.22126448
 
-<https://doi.org/10.5281/zenodo.22125912>
 
 After downloading the Zenodo archive, place the required checkpoints and result files in the expected project directories before running training, evaluation, or figure-generation scripts.
 
@@ -179,13 +179,15 @@ python -c "from modules.JQGraph.mono.model.model_pipelines.HandPose3D import Han
 
 ## Data and Code Availability
 
-The source code for the proposed JQ-Graph framework, ablation variants, comparison-model experiments, transfer experiments, dataset preprocessing utilities, and manuscript figure-generation scripts is provided in this repository.
+The source code, baseline implementations, model configuration files, experimental settings, analysis scripts, figure-generation scripts, and links to the datasets used in this study are publicly available at:  
+https://github.com/flipped-o/JQ-Graph/tree/master.
 
-The model weights, pretrained backbone weights, processed experimental data, trajectory comparison results, and figure-generation data required to reproduce the reported experiments are archived in Zenodo:
+The accompanying resources required to reproduce the reported experiments are archived in Zenodo:  
+https://doi.org/10.5281/zenodo.22126448.
 
-<>
+The Zenodo repository contains pretrained backbone weights, task-specific trained checkpoints, ablation model weights, benchmark model weights, and processed experimental data for figure generation.
 
-Third-party datasets used in this study remain subject to their original providers' licenses and terms of use. Users should cite the corresponding datasets and original sources when reusing these data.
+Dataset links provided in this repository remain subject to the original data providers' terms of use. Users should cite the corresponding datasets and original sources when reusing these data.
 
 ## License
 
