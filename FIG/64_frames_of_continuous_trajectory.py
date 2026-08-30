@@ -1,3 +1,4 @@
+
 from pathlib import Path
 
 import numpy as np
@@ -15,7 +16,7 @@ mpl.rcParams.update({
     "font.serif": ["Times New Roman", "DejaVu Serif", "serif"],
     "svg.fonttype": "none",
     "pdf.fonttype": 42,
-    "font.size": 10,
+    "font.size": 12,
     "axes.linewidth": 0.8,
     "axes.spines.right": False,
     "axes.spines.top": False,
@@ -91,18 +92,18 @@ motion_error = np.vstack([
     for name in ORDER_HEAT
 ])
 
-fig = plt.figure(figsize=(15.5, 7.5), dpi=220)
+fig = plt.figure(figsize=(18.5, 8.4), dpi=220)
 gs = GridSpec(
     2,
     2,
     figure=fig,
-    width_ratios=[1.05, 1.55],
+    width_ratios=[1.0, 1.0],
     height_ratios=[1, 1],
     left=0.045,
     right=0.985,
     bottom=0.07,
     top=0.95,
-    wspace=0.16,
+    wspace=0.12,
     hspace=0.42,
 )
 
@@ -114,7 +115,7 @@ ax3d.text2D(
     transform=ax3d.transAxes,
     ha="left",
     va="top",
-    fontsize=11,
+    fontsize=13,
     fontweight="bold",
     color="#000000",
 )
@@ -201,7 +202,7 @@ def draw_manual_legend(ax):
             transform=ax.transAxes,
             va="center",
             ha="left",
-            fontsize=8.2,
+            fontsize=10.2,
             color="#000000",
             clip_on=False,
         )
@@ -226,7 +227,7 @@ def draw_manual_legend(ax):
         transform=ax.transAxes,
         va="center",
         ha="left",
-        fontsize=8.2,
+        fontsize=10.2,
         color="#000000",
         clip_on=False,
     )
@@ -250,7 +251,7 @@ def draw_manual_legend(ax):
         transform=ax.transAxes,
         va="center",
         ha="left",
-        fontsize=8.2,
+        fontsize=10.2,
         color="#000000",
         clip_on=False,
     )
@@ -292,7 +293,7 @@ def add_centered_tick_triangles(ax, tick_positions, labels, y_arrow=-0.028, y_te
             transform=trans,
             ha="center",
             va="top",
-            fontsize=8.6,
+            fontsize=10.6,
             color="#000000",
         )
 
@@ -306,7 +307,7 @@ ax_pos.text(
     transform=ax_pos.transAxes,
     ha="left",
     va="bottom",
-    fontsize=12,
+    fontsize=14,
     fontweight="bold",
     color="#000000",
 )
@@ -318,8 +319,8 @@ pos_ticks = np.array([0, 7, 15, 23, 31, 39, 47, 55, 63])
 add_centered_tick_triangles(ax_pos, pos_ticks, ["1", "8", "16", "24", "32", "40", "48", "56", "64"])
 ax_pos.set_xlabel("Sequence position", labelpad=29, color="#000000")
 cbar_pos = fig.colorbar(im_pos, ax=ax_pos, fraction=0.018, pad=0.022)
-cbar_pos.set_label("MPJPE (mm)", fontsize=9, color="#000000")
-cbar_pos.ax.tick_params(labelsize=8, colors="#000000")
+cbar_pos.set_label("MPJPE (mm)", fontsize=11, color="#000000")
+cbar_pos.ax.tick_params(labelsize=10, colors="#000000")
 cbar_pos.ax.text(
     0.5,
     1.03,
@@ -327,7 +328,7 @@ cbar_pos.ax.text(
     ha="center",
     va="bottom",
     transform=cbar_pos.ax.transAxes,
-    fontsize=7.5,
+    fontsize=9.5,
     color="#000000",
 )
 
@@ -340,7 +341,7 @@ ax_mot.text(
     transform=ax_mot.transAxes,
     ha="left",
     va="bottom",
-    fontsize=12,
+    fontsize=14,
     fontweight="bold",
     color="#000000",
 )
@@ -356,8 +357,8 @@ add_centered_tick_triangles(
 )
 ax_mot.set_xlabel("Frame transition in sequence", labelpad=29, color="#000000")
 cbar_mot = fig.colorbar(im_mot, ax=ax_mot, fraction=0.018, pad=0.022)
-cbar_mot.set_label("MPJVE (mm/frame)", fontsize=9, color="#000000")
-cbar_mot.ax.tick_params(labelsize=8, colors="#000000")
+cbar_mot.set_label("MPJVE (mm/frame)", fontsize=11, color="#000000")
+cbar_mot.ax.tick_params(labelsize=10, colors="#000000")
 cbar_mot.ax.text(
     0.5,
     1.03,
@@ -365,11 +366,16 @@ cbar_mot.ax.text(
     ha="center",
     va="bottom",
     transform=cbar_mot.ax.transAxes,
-    fontsize=7.5,
+    fontsize=9.5,
     color="#000000",
 )
 
-for ext in ["png", "svg", "pdf"]:
-    fig.savefig(f"{OUT_STEM}.{ext}", bbox_inches="tight", pad_inches=0.045)
+fig.savefig(
+    f"{OUT_STEM}.tiff",
+    format="tiff",
+    dpi=300,
+    bbox_inches="tight",
+    pad_inches=0.045,
+)
 
 plt.close(fig)
